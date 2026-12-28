@@ -10,8 +10,8 @@
       "summary": "CarPlay in full view (748x856), decoded in hardware. Test build, try it parked. New in 0.1.13: a shorter reconnect, 30 pictures a second. If the iPhone stays silent, unplug it and connect it again. FM keeps playing. kaamo5's Lysview (GPLv2) over Nemoview's hardware video path. Credits: Lystic317, kaamo5, Zephyre195/aaayd, Salru13, nis057489, sls13n, OpenIHU, FFmpeg. Source: sources/Nemoplay-0.1.13.zip",
       "author": "mazzarin",
       "url": "packages/0x000000CB-0.1.13.zip",
-      "size": 404362,
-      "sha256": "539c90ad0f0c659eac93fc1dc1971b43e37771571e06bf21ccf5f3c1592ecd4f",
+      "size": 425073,
+      "sha256": "69f9adb99f78fdf3cfa8e08f024a9bf821a055bca11f7b5f26133a5b29dc077f",
       "ihu": [
         "3.0"
       ]
