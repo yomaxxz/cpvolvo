@@ -4,16 +4,152 @@
   "apps": [
     {
       "id": "0x000000CB",
-      "name": "Nemoplay",
-      "version": "0.1.13",
-      "versionCode": 14,
-      "summary": "CarPlay in full view (748x856), decoded in hardware. Test build, try it parked. New in 0.1.13: a shorter reconnect, 30 pictures a second. If the iPhone stays silent, unplug it and connect it again. FM keeps playing. kaamo5's Lysview (GPLv2) over Nemoview's hardware video path. Credits: Lystic317, kaamo5, Zephyre195/aaayd, Salru13, nis057489, sls13n, OpenIHU, FFmpeg. Source: sources/Nemoplay-0.1.13.zip",
+      "name": "Mjolnir",
+      "version": "0.1.33",
+      "versionCode": 34,
+      "summary": "CarPlay in full view (748x856). The hardware of your car decodes the picture. FM continues to play. This is a beta. If your iPhone does not send a picture, disconnect it. Then connect it again. Credits: kaamo5's Lysview (GPLv2), Nemoview, Lystic317, Zephyre195/aaayd, Salru13, nis057489, sls13n, dkholode, OpenIHU, FFmpeg, BearSSL. Source: sources/Mjolnir-0.1.33.zip",
       "author": "mazzarin",
-      "url": "packages/0x000000CB-0.1.13.zip",
-      "size": 1282977,
-      "sha256": "8577d13788cde26ab82116671ca8a646c0a8c776b6bfa0701353fb5c833f9736",
+      "url": "packages/0x000000CB-0.1.33.zip",
+      "size": 730060,
+      "sha256": "af748997f024aef2745c0560877fe339440fa2bf0e71e3af1ce3f428a30af952",
       "ihu": [
         "3.0"
+      ]
+    },
+    {
+      "id": "0x000000CC",
+      "name": "Stormbreaker",
+      "version": "0.3.1",
+      "versionCode": 20,
+      "summary": "Maps from your iPhone on the driver display, and CarPlay in full view or in the home tile. FM continues to play. This is a beta. If your iPhone does not send a picture, disconnect it. Then connect it again. Source: sources/Stormbreaker-0.3.1.zip",
+      "author": "mazzarin",
+      "url": "packages/0x000000CC-0.3.1.zip",
+      "size": 1757405,
+      "sha256": "f4897e1f8c95e8569f14cc117d616240eab6e2c1be92bf92a7481e837d42a291",
+      "ihu": [
+        "3.0"
+      ],
+      "versions": [
+        {
+          "version": "0.3.0",
+          "versionCode": 19,
+          "url": "packages/0x000000CC-0.3.0.zip",
+          "size": 1741735,
+          "sha256": "783b299ee69fefe7f88b5a91622d7efb8f63e5a4d6f58aba1dd0c66ad4c2ff7e",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "0.2.0",
+          "versionCode": 18,
+          "url": "packages/0x000000CC-0.2.0.zip",
+          "size": 1492616,
+          "sha256": "7c347a8d5659f10a57c94b9c009ae02a78a18f7b30118f5413b0e3aca8c9a60a",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "0.1.16",
+          "versionCode": 17,
+          "url": "packages/0x000000CC-0.1.16.zip",
+          "size": 1222387,
+          "sha256": "a98bd1e72915ffd208acad6b7fa1a170b4fbee5c3876797ad346bb465b98200f",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "0.1.15",
+          "versionCode": 16,
+          "url": "packages/0x000000CC-0.1.15.zip",
+          "size": 1221990,
+          "sha256": "58e884bc1b308bf3cf9aed8ddbf4b50e0007afe4ffdab7845a8718825eebd6fd",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "0.1.14",
+          "versionCode": 15,
+          "url": "packages/0x000000CC-0.1.14.zip",
+          "size": 1211318,
+          "sha256": "de5bf5758668b05cd2c079be5f1d923e1194cb7032b52cc7a39f7d7092f0e6d1",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "0.1.13",
+          "versionCode": 14,
+          "url": "packages/0x000000CC-0.1.13.zip",
+          "size": 1198837,
+          "sha256": "434b287304ab43560573033f95d40feea646e6cb53bbc95b51eb041953e24245",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "0.1.12",
+          "versionCode": 13,
+          "url": "packages/0x000000CC-0.1.12.zip",
+          "size": 905813,
+          "sha256": "5c8567d69da7b71991462f9dbb694da02105d63c1fc741dd53981f3c0eff76f4",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "0.1.11",
+          "versionCode": 12,
+          "url": "packages/0x000000CC-0.1.11.zip",
+          "size": 886478,
+          "sha256": "26a86704c3cac6d18effc354bb4a79a7a4650f224378bc96b02464746e1c4266",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "0.1.10",
+          "versionCode": 11,
+          "url": "packages/0x000000CC-0.1.10.zip",
+          "size": 880712,
+          "sha256": "8b0cbae6549c3b0d94b12de05832db9e8b1a4864aba3950639cb356a7ced73be",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "0.1.9",
+          "versionCode": 10,
+          "url": "packages/0x000000CC-0.1.9.zip",
+          "size": 856301,
+          "sha256": "c2d09e88d44341d06ed000a937c56d928232632ec752ced0784357bf90ed0d53",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "0.1.8",
+          "versionCode": 9,
+          "url": "packages/0x000000CC-0.1.8.zip",
+          "size": 852194,
+          "sha256": "a82af86ea881a761039312c3293cd808c4b321a2bfcfced74061df18dc2bf7a9",
+          "ihu": [
+            "3.0"
+          ]
+        },
+        {
+          "version": "0.1.7",
+          "versionCode": 8,
+          "url": "packages/0x000000CC-0.1.7.zip",
+          "size": 763489,
+          "sha256": "b631077aff8834a88c44fbcc53cfdf28c0463341cfd9a03c205be2da8d1de067",
+          "ihu": [
+            "3.0"
+          ]
+        }
       ]
     }
   ]
